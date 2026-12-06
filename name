@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Website Gallery</h1>
+        <p>A page demonstrating website styling.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="page1.html">About</a></li>
+            <li><a href="page2.html">Gallery</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Gallery Page</h2>
+        <p>This page shares the same navigation, header, footer, and CSS stylesheet as the other pages.</p>
+        <p>You can add images and other content here while keeping the design consistent.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Website</p>
+    </footer>
+</body>
+</html>
