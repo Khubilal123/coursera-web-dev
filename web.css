@@ -38,6 +38,17 @@ nav {
     padding: 15px;
 }
 
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
 /* Step 5: Descendant selector for ONLY the image in nav */
 nav img {
     width: 10%;
@@ -96,6 +107,7 @@ p {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
+    gap: 15px;
 }
 
 /* Link & image styling */
@@ -104,13 +116,20 @@ a {
     text-decoration: none;
 }
 
-a:hover {
+a:hover,
+a:focus {
     text-decoration: underline;
+    outline: 2px solid #facc15;
+    outline-offset: 2px;
 }
 
 /* Dark teal-blue on #ffffff main passes WAVE contrast */
 main a {
     color: #1b4965;
+}
+
+footer a {
+    color: #ffffff;
 }
 
 img {
